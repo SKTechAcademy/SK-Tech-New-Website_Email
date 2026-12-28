@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta name="robots" content="noindex,nofollow,noarchive" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#061123" />
@@ -8,17 +9,21 @@
     <meta property="og:title" content="SK Tech Interview Dashboard" />
     <meta property="og:description" content="Interviews, available slots and job opportunities in one place." />
     <meta property="og:type" content="website" />
-    <link rel="icon" href="/sk-tech-logo.png" type="image/png" />
+    <link rel="icon" href="./sk-tech-logo.png" type="image/png" />
     <title>Interview Dashboard | SK Tech</title>
+    <script type="module" crossorigin src="./assets/interviews-BBYELU7a.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/validation-B-sK4Qtv.js">
+    <link rel="stylesheet" crossorigin href="./assets/interviews-B89E7KEV.css">
   </head>
   <body>
+    <div role="status" style="position:relative;z-index:1000;padding:12px 16px;background:#fff3cd;color:#563c00;text-align:center;font:700 14px/1.4 system-ui,sans-serif;border-bottom:2px solid #eab308">SK TECH • STAGING PREVIEW ONLY — Test data only. Do not enter real candidate information or upload personal documents. Not the live website.</div>
     <a class="dashboard-skip-link" href="#dashboard-content">Skip to dashboard</a>
     <div class="dashboard-backdrop" aria-hidden="true"></div>
 
     <main id="dashboard-content" class="dashboard-shell">
       <header class="dashboard-hero">
         <a class="dashboard-brand" href="./" aria-label="SK Tech home">
-          <img src="/sk-tech-logo.png" width="66" height="66" alt="SK Tech logo" />
+          <img src="./sk-tech-logo.png" width="66" height="66" alt="SK Tech logo" />
           <span><strong>SK TECH <em>Interview Dashboard</em></strong><small>Interviews, available slots and live job opportunities in one place.</small></span>
         </a>
         <span class="live-pill"><i aria-hidden="true"></i> Live dashboard</span>
@@ -102,7 +107,7 @@
     <dialog class="booking-dialog" data-booking-dialog aria-labelledby="booking-dialog-title">
       <form class="booking-wizard" method="dialog" novalidate data-booking-wizard>
         <header class="booking-wizard__header">
-          <div class="booking-wizard__brand"><img src="/sk-tech-logo.png" width="48" height="48" alt="" /><span><small>Interview scheduling</small><strong id="booking-dialog-title">Schedule an Interview</strong><em>SK TECH · Your Future, Our Mission</em></span></div>
+          <div class="booking-wizard__brand"><img src="./sk-tech-logo.png" width="48" height="48" alt="" /><span><small>Interview scheduling</small><strong id="booking-dialog-title">Schedule an Interview</strong><em>SK TECH · Your Future, Our Mission</em></span></div>
           <button class="dialog-close" type="button" aria-label="Close interview form" data-close-booking>×</button>
         </header>
 
@@ -168,6 +173,5 @@
 
     <div class="dashboard-toast" data-dashboard-toast role="status" aria-live="polite" hidden></div>
     <noscript><div class="dashboard-noscript">JavaScript is required for the live dashboard. Contact support@mysktech.com if you need help.</div></noscript>
-    <script type="module" src="/src/dashboard.ts"></script>
   </body>
 </html>
